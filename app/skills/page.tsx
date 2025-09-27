@@ -1,6 +1,6 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faCog } from '@fortawesome/free-solid-svg-icons';
-import { faReact, faHtml5, faCss3, faJs, faGithub } from '@fortawesome/free-brands-svg-icons';
+import { faReact, faHtml5, faJs, faGithub } from '@fortawesome/free-brands-svg-icons';
 import ProfileCard from '../components/ProfileCard';
 import NavSidebar from '../components/NavSidebar';
 
